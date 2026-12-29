@@ -19,13 +19,25 @@ def decript(message, key):
 
 
 user_choice = input("Enter e to encript or d decript ")
-
-if user_choice == "e" or user_choice == "E":
+while user_choice!= "e" and user_choice!= "d":
+        user_choice = input("Enter e to encript or d decript ")
+if user_choice == "e":
     message = input("Enter message ")
-    key = int(input("Enter key "))
+    while message == "":
+        message = input("Please enter message ")
+    key = input("Enter key ")
+    while not key.isdigit():
+        key = input("Your key must be a number!")
+    key = int(key)
     print(encript(message, key))
 
-elif user_choice == "d" or user_choice == "D":
+elif user_choice == "d":
     message = input("Enter message ")
-    key = int(input("Enter key "))
+    while message == "":
+            message = input("Please enter message ")
+    key = input("Enter key ")
+    while not key.isdigit():
+        key = input("Your key must be a number!")
+    key = int(key)
     print(decript(message, key))
+
