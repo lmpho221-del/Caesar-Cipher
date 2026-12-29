@@ -18,3 +18,13 @@ Allows users to choose between encryption and decryption.
 
 #
 this is my first project ever,any tips or comments are appreciated.
+
+
+### Version 1
+- Implemented encryption and decryption.
+- 
+### Version 2
+- Added validation for menu choices.
+- Added validation for numerical keys.
+- Prevented users from entering empty messages.
+- Added repeated prompts for invalid inputs.
